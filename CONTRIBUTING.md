@@ -11,6 +11,9 @@ required to run it. This guide covers how the code is organized and the design r
 - `node tools/preview.mjs '#/digest' out.png 1440 900 dark` renders a screenshot of any route
   (needs Playwright). Add `390 844` for phone size.
 - `node tools/e2e.mjs <folder-with-built-index> <out-folder>` walks the whole product from a clean first run.
+- URL switches: `?skip-onboarding` opens straight into the product, `?skip-onboarding&tour` also starts the product tour
+  (the case study's "guided tour"), `?fresh` restores the sample workspace and starts the whole first run from the welcome
+  page (the case study's "whole experience"), and `?theme=light|dark` sets the appearance.
 
 ## Architecture
 

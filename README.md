@@ -4,7 +4,7 @@
 
 <p align="center">Halo turns the signal you already create (meetings, commits, design edits, tickets) into status updates in your own voice, sized for a teammate, a manager or an executive. So nobody writes another status update, or sits in another status meeting.</p>
 
-<p align="center"><a href="https://indo1919.github.io/Halo/"><b>Open the live prototype</b></a> &nbsp;·&nbsp; <a href="film/halo-launch-film.mp4">Watch the film</a> &nbsp;·&nbsp; <a href="brand/Halo-Brand-Guidelines.pdf">Brand guidelines</a></p>
+<p align="center"><a href="https://indo1919.github.io/Halo/"><b>Open the live prototype</b></a> &nbsp;·&nbsp; <a href="case-study.html">Read the case study</a> &nbsp;·&nbsp; <a href="film/halo-launch-film.mp4">Watch the film</a> &nbsp;·&nbsp; <a href="brand/Halo-Brand-Guidelines.pdf">Brand guidelines</a></p>
 
 ![Halo home screen](docs/screenshots/home.png)
 
@@ -81,6 +81,8 @@ The welcome page explains Halo without asking anyone to press play. Under the he
 
 ```
 index.html              Built, self-contained app (what GitHub Pages serves)
+case-study.html         The design case study: the spark, research, market, testing, decisions, lessons
+case-study/             Screens used by the case study (from docs/screenshots, 2400px)
 halo.config.js          Optional live AI proxy URL
 src/                    App source: styles/ and js/ (core, shell, screens)
 brand/                  Logo system, tokens, icons, social images, guidelines (HTML + PDF)
